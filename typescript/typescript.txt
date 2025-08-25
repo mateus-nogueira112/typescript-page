@@ -1,0 +1,172 @@
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, Text, View, ScrollView, Image, TextInput } from 'react-native';
+
+export default function App() {
+  return (
+    <View style={styles.container}>
+      <ScrollView contentContainerStyle={styles.scrollContainer}>
+
+          <View style={styles.header}>
+            <Text style={styles.nome}>Infotec.</Text>
+            <Image source={require('./assets/81552.png')} style={styles.icone}/> /* zindex */
+          </View>
+
+        <View style={styles.borda}>
+
+          <View style={styles.inicio}>
+
+            <Text style={styles.texto}>TypeScript</Text>
+
+            <Text style={styles.textoInicio}>
+              Uma linguagem de programação de código aberto, desenvolvida pela Microsoft, que se baseia em JavaScript e adiciona tipagem estática opcional ao código.
+            </Text>
+
+          </View>
+
+          <View style={styles.divisor}></View>
+      
+          <Text style={styles.textoTitulo}>O que é TypeScript?</Text>
+          
+          <Text style={styles.textoCorrido}>TypeScript é uma linguagem de programação que se baseia no JavaScript, adicionando a ele recursos como tipagem estática e verificação de tipos em tempo de desenvolvimento. Isso significa que, com TypeScript, os desenvolvedores podem declarar os tipos de variáveis, parâmetros e retornos de funções, ajudando a detectar erros antes mesmo do código ser executado. Além disso, TypeScript oferece melhor suporte a ferramentas como editores de código, autocomplete e refatoração. Ele é compatível com todo o código JavaScript, e é frequentemente usado em projetos maiores onde a previsibilidade e a organização do código são essenciais. Para ser executado, o código TypeScript é convertido para JavaScript puro, que é compreendido pelos navegadores e ambientes como o Node.js.</Text>
+          
+          <Image source={{uri:"https://miro.medium.com/v2/resize:fit:1100/format:webp/0*4s4Mu_hI_jR56iXg.png"}} style={styles.image}/>
+          
+          <View style={styles.divisor}></View>
+
+          <Text style={styles.textoTitulo}>Vantagens:</Text>
+          <Text style={styles.listaItem}>• Tipagem estática ajuda a evitar erros.</Text>
+          <Text style={styles.listaItem}>• Facilita a leitura e manutenção do código.</Text>
+          <Text style={styles.listaItem}>• Compatível com JavaScript puro.</Text>
+
+          <View style={styles.divisor}></View>
+
+          <Text style={styles.textoTitulo}>Desvantagens:</Text>
+          <Text style={styles.listaItem}>• Pode ter curva de aprendizado inicial.</Text>
+          <Text style={styles.listaItem}>• Requer compilação (não roda direto no navegador).</Text>
+          <Text style={styles.listaItem}>• Pode aumentar o tempo de configuração de projetos simples.</Text>
+
+          <StatusBar style="auto" />
+
+        </View>
+
+        <View style={[styles.header, styles.headerFinal]}></View>
+
+    </ScrollView>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#ffffffff',
+    justifyContent: 'flex-start',
+  },
+
+  header: {
+    width: 'auto',
+    height: 60,
+    backgroundColor: '#00C853',
+  },
+
+  icone: {
+    width: '15%',
+    height: '55%',
+    alignSelf: 'flex-end',
+  },
+
+  inicio: {
+  backgroundColor: '#DDDDDD',
+  width: '100%',
+  maxWidth: 600,
+  padding: 16,
+  borderRadius: 14,
+  marginBottom: 16,
+  alignSelf: 'center',
+  marginLeft: 16,
+},
+
+
+  texto: {
+    fontSize: 60,
+    alignItems:'left',
+    color: 'black',
+    textAlign: 'center',
+  },
+
+  textoInicio:{
+    width: '100%',
+    paddingHorizontal: 8,
+    fontSize: 16,
+    lineHeight: 22,
+    color: 'black',
+  },
+
+  image: {
+    width:'100%',
+    height: 200,
+    resizeMode: 'contain',
+    marginVertical: 16,
+ },
+
+  textoTitulo: {
+    fontSize: 30,
+    alignItems:'center',
+    color: 'black',
+    textAlign: 'center',
+    fontWeight: 'bold',
+},
+
+  textoCorrido: {
+    width: '100%',
+    paddingHorizontal: 8,
+    fontSize: 16,
+    lineHeight: 22,
+    color: 'black'
+
+},
+
+  borda: {
+    paddingHorizontal: 8,
+    paddingTop: 8,
+  },
+
+  headerFinal: {
+    marginTop: 20,
+  },
+
+  scrollContainer: {
+  flexGrow: 1,
+  justifyContent: 'space-between',
+},
+
+footer: {
+  height: 60,
+  backgroundColor: '#00C853',
+  marginTop: 16, 
+},
+
+nome: {
+  color: 'black',
+  fontSize: 40,
+  fontWeight: 'bold',
+  textAlign: 'left',
+  lineHeight: 60, 
+  paddingLeft: 16,
+},
+
+listaItem: {
+  fontSize: 16,
+  color: 'black',
+  lineHeight: 24,
+  paddingLeft: 16,
+  paddingBottom: 4,
+},
+
+divisor: {
+  height: 1,
+  backgroundColor: '#ccc',
+  marginVertical: 16,
+},
+
+});
